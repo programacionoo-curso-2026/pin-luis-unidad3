@@ -1,0 +1,15 @@
+TALLER 24 - LUIS PIN
+
+Archivos preparados:
+- Informe_Taller24_Luis_Pin.docx
+- historial_evaluacion_docente.go
+- Presentacion_Taller24_Luis_Pin.pdf (copia del archivo enviado a ChatGPT)
+
+IMPORTANTE:
+1. La consigna solicita una presentación en PowerPoint. Si Luis tiene el archivo .pptx original, debe colocar ese .pptx en el repositorio en lugar de depender solo del PDF.
+2. También debe incluir el código fuente del proyecto asignado por el docente.
+3. Luego ejecutar dentro del repositorio:
+   git add .
+   git commit -m "Taller 24 revision de codigo"
+   git push
+4. En Canvas se entrega el enlace del repositorio.
